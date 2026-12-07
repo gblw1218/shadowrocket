@@ -76,7 +76,7 @@ for (const keyword in keywordsToNames) {
 
 if (!titleFlag) {
     flagIcon = '♠';
-    newTitle = '♠边角料';
+    newTitle = '🌍兜底';
 }
 
 const map = globalThis.map || (globalThis.map = {});
