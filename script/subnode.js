@@ -4,7 +4,7 @@ const keywordsToNames = {
     // ================= 🚀 第一梯队：亚太核心主力 =================
     "香港|HK|Hong Kong|HKSAR|港澳|港": { area: "🇭🇰香港", flag: "🚀" },
     "澳门|澳門|MO|Macao|Macau": { area: "🇲🇴澳门", flag: "🚀" },
-    "台湾|台灣|台北|新北|桃园|台中|台南|高雄|湾湾|TW|Taiwan|Taipei|Kaohsiung|TPE": { area: "🇹🇼台湾", flag: "🚀" },
+    "台湾|台灣|台北|新北|桃园|台中|台南|高雄|湾湾|TW|Taiwan|Taipei|Kaohsiung|TPE": { area: "💎台湾", flag: "🚀" },
     "新加坡|狮城|SG|Singapore|SIN|LionCity": { area: "🇸🇬新加坡", flag: "🚀" },
     "日本|东京|大阪|名古屋|福冈|北海道|JP|NRT|KIX|HND|Tokyo|Japan|Osaka|Nagoya": { area: "🇯🇵日本", flag: "🚀" },
     "韩国|首尔|釜山|仁川|春川|KR|Korea|South Korea|Seoul|Busan|SEL|ICN": { area: "🇰🇷韩国", flag: "🚀" },
@@ -75,8 +75,8 @@ for (const keyword in keywordsToNames) {
 }
 
 if (!titleFlag) {
-    flagIcon = '💎';
-    newTitle = '💎边角料';
+    flagIcon = '♠';
+    newTitle = '♠边角料';
 }
 
 const map = globalThis.map || (globalThis.map = {});
