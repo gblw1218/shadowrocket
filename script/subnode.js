@@ -82,5 +82,5 @@ if (!titleFlag) {
 const map = globalThis.map || (globalThis.map = {});
 map[newTitle] = (map[newTitle] || 0) + 1;
 
-$server.title = `${customCharStart} ${flagIcon}-${newTitle}#${map[newTitle]}`;
+$server.title = `${customCharStart}-${newTitle}#${map[newTitle]}${flagIcon}`;
 return true;
